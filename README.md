@@ -94,3 +94,4 @@ All notes are in "Levels" Folder.
 - **Git fundamentals:** `git clone` pulls a repository locally, `git log` / `git show` inspect commit history for removed secrets, `git branch -a` lists hidden branches, and `git tag` lists tagged commits.
 - **Pushing changes:** `git add`, `git commit`, and `git push` submit changes back to a remote repository (sometimes hitting pre-receive hooks that require specific files or messages).
 - **Restricted shells:** When a shell restricts commands or uppercases your input, built-in variables like `$0` can spawn a standard shell without using letters.
+
